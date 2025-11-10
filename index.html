@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Redes Joyería Any</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #ff92b6, #92ffdb);
+      font-family: system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      width:95%;
+      max-width:420px;
+      padding:28px;
+      border-radius:22px;
+      background:rgba(255, 255, 255, 0); /* 100% transparente */
+      border:1px solid rgba(255,255,255,0.35); /* opcional */
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      text-align:center;
+      position:relative;
+    }
+
+
+    /* Decoraciones */
+    .card::before {
+      content: "♡";
+      position: absolute;
+      font-size: 36px;
+      color: #ff9ac6;
+      top: 12px;
+      left: 14px;
+      opacity: 0.4;
+    }
+
+    .card::after {
+      content: "♡";
+      position: absolute;
+      font-size: 30px;
+      color: #ff9ac6;
+      bottom: 12px;
+      right: 14px;
+      opacity: 0.4;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: contain;
+      background: white;
+      padding: 6px;
+      border: 3px solid #ff9ac6;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 22px;
+      color: #d10068;
+      letter-spacing: 1px;
+    }
+
+    .btn {
+      display: block;
+      width: 86%;
+      margin: 10px auto;
+      padding: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 14px;
+      background: #ff7bb5;
+      color: white;
+      transition: 0.2s ease;
+      box-shadow: 0 3px 9px rgba(255, 0, 125, 0.20);
+    }
+
+    .btn:hover {
+      background: #ff5da4;
+    }
+
+    footer {
+      font-size: 12px;
+      color: #aa5c7d;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <img class="avatar" src="joyeriaAny.png" alt="Foto">
+    <h1>JOYERÍA ANY</h1>
+
+    <a class="btn" href="https://www.tiktok.com/@joyeriana1?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+    <a class="btn" href="https://www.facebook.com/share/17MJj3eUAJ/" target="_blank">Facebook</a>
+    <a class="btn" href="https://wa.me/message/3TOMMCZMN6PQM1" target="_blank">WhatsApp</a>
+
+    <footer>Gracias por visitar.</footer>
+  </div>
+</body>
+</html>
